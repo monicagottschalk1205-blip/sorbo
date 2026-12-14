@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sorbo — matcha pop-ups in San Antonio</title>
+<meta name="description" content="A matcha pop-up that moves around San Antonio, Texas. Walk-up Saturdays and private events.">
+<meta name="theme-color" content="#f4f0e4">
+<link rel="icon" type="image/svg+xml" href="logo/sorbo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Shippori+Mincho:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function (d) {
+    d.classList.add('js');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash) d.classList.add('no-intro');
+    setTimeout(function () { d.classList.add('no-intro'); }, 6000);
+  })(document.documentElement);
+</script>
+</head>
+<body>
+
+<div class="opener" aria-hidden="true">
+  <div class="opener-cup">
+    <img src="images/cup-empty.webp" alt="" width="800" height="800">
+    <img class="foam" src="images/foam.webp" alt="" width="800" height="800">
+  </div>
+  <img class="opener-word" src="logo/sorbo-wordmark.svg" alt="" width="2485" height="759">
+</div>
+
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+
+<header class="nav">
+  <a class="nav-logo" href="#top" aria-label="Sorbo"><svg viewBox="0 0 2485 759" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M0 743C35 736 53 733 69 733C79 733 90 734 102 736C172 750 197 753 236 753C302 753 357 735 399 698C437 666 456 621 456 562C456 516 448 483 428 452C400 408 353 375 228 316C109 260 77 227 77 161C77 128 88 97 106 74C130 46 164 32 212 32C277 32 328 57 356 103C372 130 380 159 384 208H417L423 11C396 21 378 26 363 26C353 26 341 24 326 21C263 6 246 4 208 4C148 4 103 19 65 52C24 88 2 138 2 197C2 245 17 284 46 315C74 345 105 364 190 405C339 477 376 515 376 594C376 676 322 724 231 724C165 724 113 704 81 667C54 635 44 603 40 541H7Z"/><path d="M490 496C490 651 586 754 731 754C883 754 979 649 979 482C979 325 883 222 737 222C668 222 605 246 563 289C517 336 490 413 490 496ZM583 483C583 330 636 245 732 245C830 245 886 335 886 491C886 645 832 730 734 730C638 730 583 640 583 483Z"/><path d="M1027 236V258C1084 258 1096 273 1096 348V616C1096 709 1090 717 1023 719V741H1252V719C1185 717 1180 710 1180 616V459C1180 406 1189 365 1207 332C1228 294 1256 272 1282 272C1298 272 1304 278 1310 300C1316 319 1325 325 1347 325C1379 325 1400 309 1400 284C1400 249 1367 222 1324 222C1265 222 1211 265 1178 341C1178 327 1178 316 1178 309C1178 288 1177 275 1175 225Z"/><path d="M1567 681C1622 734 1670 755 1735 755C1874 755 1960 649 1960 479C1960 322 1877 222 1747 222C1675 222 1624 253 1585 320V208C1585 156 1587 75 1591 8L1430 16V38C1499 39 1503 44 1503 129V564C1503 697 1503 704 1500 743H1527ZM1581 498C1581 341 1638 249 1734 249C1822 249 1867 331 1867 491C1867 650 1820 732 1728 732C1678 732 1634 706 1612 663C1591 624 1581 570 1581 498Z"/><path d="M1996 496C1996 651 2092 754 2237 754C2389 754 2485 649 2485 482C2485 325 2389 222 2243 222C2174 222 2111 246 2069 289C2023 336 1996 413 1996 496ZM2089 483C2089 330 2142 245 2238 245C2336 245 2392 335 2392 491C2392 645 2338 730 2240 730C2144 730 2089 640 2089 483Z"/></g></svg></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="#popups" data-t="nav.pop">Pop-ups</a>
+    <a href="#menu" data-t="nav.menu">Menu</a>
+    <a href="#private" data-t="nav.private">Private events</a>
+    <a href="#about">Inés</a>
+  </nav>
+  <div class="nav-end">
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn btn-small" href="#book" data-t="nav.book">Book us</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="navLinks" data-t-aria="nav.open" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ───────── hero ───────── -->
+<section class="hero" id="top">
+  <h1 class="sr">Sorbo</h1>
+  <img class="hero-word" src="logo/sorbo-wordmark.svg" alt="" width="2485" height="759">
+  <div class="hero-row">
+    <div class="hero-lead">
+      <p class="hero-h" data-t="hero.h">Matcha whisked to order, in a different San Antonio courtyard <em>most Saturdays.</em></p>
+      <div class="actions">
+        <a class="btn" href="#popups" data-t="hero.cta">See the dates</a>
+        <a class="text-link" href="#book" data-t="hero.cta2">Bring us to your event</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <p data-t="hero.p">Sorbo is a pop-up: one table, one bowl, one whisk. We set up for a morning, pour until we run out, and move on.</p>
+      <div class="next">
+        <p class="next-l" data-t="next.l">Next pop-up</p>
+        <p class="next-d" id="nextDate"></p>
+        <p class="next-p" id="nextPlace"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reel wrap" aria-hidden="false">
+  <figure class="ph"><img src="images/pour.webp" width="1080" height="1333" alt="Matcha pouring into a glass of cold milk and swirling through it" data-t-alt="alt.pour" data-drift="7"></figure>
+  <figure class="ph"><img src="images/strawberry-pour.webp" width="1100" height="1957" loading="lazy" alt="Milk being poured over strawberry purée in a glass" data-t-alt="alt.strawberry" data-drift="-5"></figure>
+  <figure class="ph"><img src="images/cheers.webp" width="900" height="1377" loading="lazy" alt="Hands clinking glasses of iced matcha with paper straws" data-t-alt="alt.cheers" data-drift="4"></figure>
+</section>
+
+<!-- ───────── pop-up calendar ───────── -->
+<section class="popups" id="popups" aria-labelledby="popH">
+  <div class="popups-in wrap">
+    <div class="popups-head">
+      <h2 id="popH" class="rv" data-t="pop.h">Where we’ll be.</h2>
+      <p class="lead" data-t="pop.p">Most Saturdays, 9 am to 1 pm, until the matcha runs out. Walk up, no reservation. If the weather turns, we post the change that morning.</p>
+      <p class="pop-more" data-t="pop.more">Want us at your own event? <a class="text-link" href="#book">Ask for a private pop-up</a></p>
+    </div>
+    <ol class="dates" id="dates"></ol>
+  </div>
+</section>
+
+<!-- ───────── menu ───────── -->
+<section class="menu" id="menu" aria-labelledby="menuH">
+  <div class="menu-stage">
+    <div class="menu-left">
+      <div>
+        <h2 id="menuH" data-t="menu.h">What we pour</h2>
+        <p data-t="menu.p">Three drinks and one thing to put on top. Oat, almond or dairy.</p>
+      </div>
+      <ol class="flavors">
+        <li><button type="button" data-flavor="0" aria-pressed="true" data-t="f0">Vanilla</button></li>
+        <li><button type="button" data-flavor="1" aria-pressed="false" data-t="f1">Strawberry</button></li>
+        <li><button type="button" data-flavor="2" aria-pressed="false" data-t="f2">Classic</button></li>
+        <li><button type="button" data-flavor="3" aria-pressed="false" data-t="f3">+ Pink cream</button></li>
+      </ol>
+      <p class="flavor-desc" aria-live="polite"></p>
+    </div>
+    <div class="glass">
+      <img class="is-on" src="images/drink-vainilla.webp" width="900" height="1350" alt="A tall glass of iced matcha latte over a pale vanilla milk, in hard sunlight" data-t-alt="alt.dv" data-g="0">
+      <img src="images/drink-fresa.webp" width="900" height="1350" alt="Matcha being poured from a green bowl into a glass of milk over strawberries" data-t-alt="alt.df" data-g="1">
+      <img src="images/drink-clasico.webp" width="900" height="1350" alt="Matcha poured from a bowl over ice into a tall glass of milk" data-t-alt="alt.dc" data-g="2">
+      <img src="images/drink-crema.webp" width="900" height="1350" alt="A tall glass with a pink cream top, a layer of matcha and milk, a freeze-dried strawberry on top" data-t-alt="alt.dp" data-g="3">
+      <ul class="calls">
+        <li style="--at:19%"><span></span></li>
+        <li style="--at:52%"><span></span></li>
+        <li style="--at:82%"><span></span></li>
+      </ul>
+    </div>
+    <p class="menu-note" data-t="menu.note">Card, Apple Pay or cash. Iced, or hot if you ask.</p>
+  </div>
+</section>
+
+<!-- ───────── what one looks like ───────── -->
+<section class="strip" aria-labelledby="stripH">
+  <div class="strip-head wrap">
+    <h2 id="stripH" data-t="strip.h">Follow us on Instagram</h2>
+    <p>@sorbo.matcha</p>
+  </div>
+  <div class="strip-window">
+    <ul class="strip-track">
+      <li class="s-wide"><img src="images/bar-pour.webp" width="1100" height="1241" loading="lazy" alt="Matcha being poured from a white bowl into a row of iced cups" data-t-alt="alt.barpour"></li>
+      <li class="s-tall"><img src="images/pour-tall.webp" width="900" height="1600" loading="lazy" alt="Matcha being poured from a bowl into a glass" data-t-alt="alt.pourtall"></li>
+      <li><img src="images/whisking.webp" width="720" height="1280" loading="lazy" alt="A bamboo whisk working matcha in a bowl" data-t-alt="alt.whisking"></li>
+      <li class="s-short"><img src="images/setting.webp" width="1600" height="1280" loading="lazy" alt="A table set with pink matcha bowls and bamboo whisks" data-t-alt="alt.setting"></li>
+      <li><img src="images/pink-ribbed.webp" width="720" height="900" loading="lazy" alt="Pink cream being spooned into a ribbed glass" data-t-alt="alt.pinkribbed"></li>
+      <li class="s-tall"><img src="images/ribbed.webp" width="900" height="1088" loading="lazy" alt="A hand with gold rings holding a tall ribbed glass of matcha" data-t-alt="alt.ribbed"></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────── private events ───────── -->
+<section class="bar" id="private">
+  <div class="bar-intro wrap">
+    <figure class="ph bar-photo rv"><img src="images/table.webp" width="1200" height="1592" loading="lazy" alt="Friends raising cups of iced matcha over a long brunch table" data-t-alt="alt.table"></figure>
+    <div class="bar-copy">
+      <h2 class="rv" data-t="pv.h">Or we bring the table <em>to you.</em></h2>
+      <p class="lead rv" data-t="pv.p">Showers, birthdays, openings, offices. We bring the table, the linen, the flowers and one person who really likes whisking, and we leave your kitchen the way we found it.</p>
+      <div class="inc rv">
+        <h3 data-t="pv.inc">Always included</h3>
+        <ul>
+          <li data-t="inc1">Ceremonial-grade matcha from Uji</li>
+          <li data-t="inc2">Two syrups, cooked that week</li>
+          <li data-t="inc3">The pink cream</li>
+          <li data-t="inc4">Three kinds of milk, plus ice</li>
+          <li data-t="inc5">Cups, straws, napkins</li>
+          <li data-t="inc6">Setup and cleanup</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="plans wrap">
+    <article class="plan rv">
+      <header><h3 data-t="p1.n">The small table</h3><p data-t="p1.sub">Whisked one at a time</p></header>
+      <p class="plan-desc" data-t="p1.p">Each cup is whisked in front of the person who’s going to drink it. It takes about three minutes, and people tend to stay and talk.</p>
+      <dl>
+        <div><dt data-t="plan.guests">Guests</dt><dd data-t="p1.guests">Up to 15</dd></div>
+        <div><dt data-t="plan.time">Time</dt><dd data-t="plan.hours">2 hours</dd></div>
+        <div class="price"><dt data-t="plan.from">From</dt><dd>$320</dd></div>
+      </dl>
+    </article>
+    <article class="plan rv">
+      <header><h3 data-t="p2.n">The long table</h3><p data-t="p2.sub">Small batches, steady line</p></header>
+      <p class="plan-desc" data-t="p2.p">We whisk in small batches and keep the line moving, about a minute a cup. Good for openings, offices and bigger birthdays.</p>
+      <dl>
+        <div><dt data-t="plan.guests">Guests</dt><dd data-t="p2.guests">Up to 30</dd></div>
+        <div><dt data-t="plan.time">Time</dt><dd data-t="plan.hours">2 hours</dd></div>
+        <div class="price"><dt data-t="plan.from">From</dt><dd>$480</dd></div>
+      </dl>
+    </article>
+  </div>
+
+  <div class="extras wrap rv">
+    <h3 data-t="add.h">If you want more</h3>
+    <ul class="rows">
+      <li><span data-t="add1">Another hour</span><b>$75</b></li>
+      <li><span data-t="add2">Ten more guests</span><b>$90</b></li>
+      <li><span data-t="add3">Your name or date printed on the cups</span><b>$45</b></li>
+    </ul>
+    <p class="small" data-t="bar.travel">We travel about 30 miles from downtown San Antonio. Farther is fine with a travel fee.</p>
+  </div>
+</section>
+
+<!-- ───────── the sip ───────── -->
+<section class="sip-quote wrap">
+  <p class="def" data-t="quote.def"><b>sorbo</b> &nbsp;Spanish for a sip.</p>
+  <p class="q" data-words data-t="quote">Every cup takes about three minutes. Stay and talk while we whisk.</p>
+</section>
+
+<!-- ───────── about ───────── -->
+<section class="about wrap" id="about">
+  <figure class="ph about-photo rv"><img src="images/ines.webp" width="900" height="1200" loading="lazy" alt="A woman sipping iced matcha through a glass straw from a ribbed glass" data-t-alt="alt.ines"></figure>
+  <div class="about-copy">
+    <h2 class="rv" data-t="ab.h">Hi, I’m Inés.</h2>
+    <p data-t="ab.p1">My first matcha bar was my sister’s baby shower: a folding table, a thrift-store bowl and a whisk I didn’t know how to hold. It took me four minutes a cup. Nobody got out of line.</p>
+    <p data-t="ab.p2">Two hundred pop-ups later I own a better table, three bowls I’m attached to and a folding stool that has been to every one.</p>
+    <p data-t="ab.p3">It’s still the same idea: one table, one whisk, and a few minutes where nobody’s in a hurry.</p>
+    <p class="sign">Inés Marín</p>
+  </div>
+</section>
+
+<!-- ───────── faq ───────── -->
+<section class="faq wrap" aria-labelledby="faqH">
+  <h2 id="faqH" class="rv" data-t="faq.h">Questions</h2>
+  <div class="faq-list">
+    <details><summary data-t="q1">Do I need to reserve at a public pop-up?</summary><p data-t="a1">No. Walk up. A cup takes about three minutes, and the line moves faster than it looks.</p></details>
+    <details><summary data-t="q2">How do I pay?</summary><p data-t="a2">Card, Apple Pay or cash. Cups are $6 to $8, and the pink cream is $1.50 more.</p></details>
+    <details><summary data-t="q3">Where does a private pop-up travel?</summary><p data-t="a3">Anywhere within about 30 miles of downtown San Antonio. Farther is usually a yes, with a travel fee.</p></details>
+    <details><summary data-t="q4">How many people can you serve?</summary><p data-t="a4">The small table is happiest with 15 or fewer. The long table covers 30, and we can add guests in tens up to about 60.</p></details>
+    <details><summary data-t="q5">What do you need from us?</summary><p data-t="a5">A flat spot about six feet wide and one outlet nearby. Shade, if it’s outside. We bring the rest.</p></details>
+    <details><summary data-t="q6">How soon will I hear back?</summary><p data-t="a6">Within two days. Usually the same evening.</p></details>
+  </div>
+</section>
+
+<!-- ───────── book ───────── -->
+<section class="book" id="book" aria-labelledby="bookH">
+  <div class="wrap">
+    <div class="book-head">
+      <h2 id="bookH" class="rv" data-t="bk.h">Ask for a pop-up.</h2>
+      <p data-t="bk.p">Tell us about your event. We’ll write back within two days.</p>
+    </div>
+
+    <form id="form" novalidate>
+      <div class="fields">
+        <label><span data-t="fm.name">Your name</span><input type="text" name="name" autocomplete="name" required></label>
+        <label><span data-t="fm.contact">Email or phone</span><input type="text" name="contact" autocomplete="email" required></label>
+        <label><span data-t="fm.date">Date you have in mind</span><input type="date" name="date"></label>
+        <label><span data-t="fm.guests">About how many people</span><input type="number" name="guests" min="1" max="200" inputmode="numeric"></label>
+        <label class="wide"><span data-t="fm.place">Where is it</span><input type="text" name="place" autocomplete="off"></label>
+        <label class="wide"><span data-t="fm.notes">Anything else</span><textarea name="notes" rows="2"></textarea></label>
+      </div>
+      <div class="form-end">
+        <button class="btn btn-cream" type="submit" data-t="send">Send it</button>
+        <p class="form-error" role="alert" hidden data-t="err">Add your name and a way to reach you.</p>
+      </div>
+    </form>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <h3 id="doneHi"></h3>
+      <p data-t="done.p">This is a concept site, so nothing was sent. On a real one, this is what Inés would get:</p>
+      <blockquote id="doneNote"></blockquote>
+      <button class="text-link" type="button" id="again" data-t="again">Start over</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-line" data-t="ft.line">The last sip.</p>
+    <img class="foot-word" src="logo/sorbo-wordmark-cream.svg" alt="" width="2485" height="759" loading="lazy">
+    <div class="foot-grid">
+      <p><span data-t="ft.say">Say hi</span><br><a href="tel:+12105550147">(210) 555-0147</a><br><a href="mailto:hola@sorbo.example">hola@sorbo.example</a><br>@sorbo.matcha</p>
+      <p><span data-t="ft.when">When</span><br><span data-t="ft.pop">Pop-ups: most Saturdays, 9 to 1</span><br><span data-t="ft.priv">Private events: Friday to Sunday</span></p>
+      <p class="legal" data-t="ft.legal">A concept site by GottsDesigns. Sorbo, Inés Marín and every place named here are invented. Photos are for presentation only.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
